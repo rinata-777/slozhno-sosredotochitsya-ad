@@ -1,5 +1,4 @@
 :root {
-  /* Цвета тёмной темы */
   --bg-color: #0a0a2e;
   --text-color: #ffffff;
   --main-color: #ff0070;
@@ -7,13 +6,10 @@
   --card-bg: transparent;
   --border-color: #ffffff;
 
-  /* Фоновое изображение */
   --bg-image: url('../images/cover-image.png');
 
-  /* Шрифты */
   --font-main: 'IBM Plex Mono', monospace;
 
-  /* Отступы */
   --section-padding: 40px 20px;
   --content-gap: 20px;
 }
